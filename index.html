@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Iqra Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <!-- Fitur Tambahan: Mode Malam & Hafalan -->
+            <div class="top-actions">
+                <button id="dark-mode-btn" class="action-btn">🌙 Mode Malam</button>
+                <button id="hafalan-mode-btn" class="action-btn">🫣 Mode Hafalan</button>
+            </div>
+
+            <h1>📖 Aozora Iqra</h1>
+            <p>Mari belajar membaca Al-Qur'an dengan interaktif.</p>
+        </div>
+    </header>
+
+    <nav class="level-nav container">
+        <button class="nav-btn active" data-level="iqra1">Iqra 1</button>
+        <button class="nav-btn" data-level="iqra2">Iqra 2</button>
+        <button class="nav-btn" data-level="iqra3">Iqra 3</button>
+    </nav>
+
+    <!-- Sub-navigasi untuk Fathah, Kasrah, Dhammah -->
+    <nav class="sub-nav container" id="sub-nav">
+        <button class="sub-btn active" data-sub="dasar" id="btn-dasar">Huruf Asli</button>
+        <button class="sub-btn" data-sub="fathah">Fathah (a)</button>
+        <button class="sub-btn" data-sub="kasrah">Kasrah (i)</button>
+        <button class="sub-btn" data-sub="dhammah">Dhammah (u)</button>
+    </nav>
+
+    <main class="container">
+        <!-- Bagian Pembelajaran -->
+        <div id="learning-section">
+            <div class="section-header">
+                <h2 id="current-level-title">Pengenalan Huruf</h2>
+                <button id="start-quiz-btn" class="quiz-btn">Mulai Latihan (Kuis)</button>
+            </div>
+            <div id="character-grid" class="grid-container"></div>
+        </div>
+
+       <!-- Bagian Kuis -->
+       <div id="quiz-section" class="hidden">
+        <div class="quiz-header">
+            <h2>Latihan Soal</h2>
+            <div class="quiz-stats">
+                <span id="question-counter">Soal: 1/20</span>
+                <span id="score-display">Poin: 0</span>
+            </div>
+            <button id="exit-quiz-btn" class="exit-btn">Kembali</button>
+        </div>
+            
+            <div class="quiz-card">
+                <p class="quiz-instruction">Pilih bacaan latin yang benar untuk huruf di bawah ini!</p>
+                <div id="quiz-question" class="arabic-huge">اَ</div>
+                <div id="quiz-options" class="options-grid">
+                    <!-- Tombol pilihan akan di-generate via JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian Hasil Kuis -->
+        <div id="result-section" class="hidden result-card">
+            <h2 id="result-title">Kuis Selesai! 🎉</h2>
+            <p>Total Poin Kamu:</p>
+            <div id="final-score" class="final-score-text">100</div>
+            <div id="high-score-display" class="high-score-text">Rekor Tertinggi: 0</div>
+            <button id="back-to-learning" class="quiz-btn">Kembali Belajar</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
